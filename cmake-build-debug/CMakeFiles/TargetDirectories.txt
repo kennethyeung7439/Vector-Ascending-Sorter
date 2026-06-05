@@ -1,0 +1,3 @@
+C:/Users/kenne/CLionProjects/untitled69/cmake-build-debug/CMakeFiles/untitled69.dir
+C:/Users/kenne/CLionProjects/untitled69/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/kenne/CLionProjects/untitled69/cmake-build-debug/CMakeFiles/rebuild_cache.dir
